@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Arman Gupta 👋
 
-<!--
-**iasarmangupta-dotcom/iasarmangupta-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Flutter Developer
 
-Here are some ideas to get you started:
+I'm learning Flutter and Dart and building mobile applications with Firebase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Flutter
+- Dart
+- Firebase
+- Git & GitHub
+
+### 🚀 Currently Working On
+- Building Classico, a Flutter social application
+- Improving my Dart programming skills
+- Learning real-world app development
+
+### 🎯 My Goal
+To become a skilled Flutter developer by building practical projects.
