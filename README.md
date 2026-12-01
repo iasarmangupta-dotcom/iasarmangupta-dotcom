@@ -1,4 +1,4 @@
-### Hi there, I'm [Aapka Naam] 👋
+### Hi there, I'm [Arman gupta ] 👋
 
 I am a **Flutter & Frontend Developer** passionate about building clean, user-friendly mobile applications and modern web interfaces. I love turning ideas into fast, responsive, and visually appealing digital products.
 
@@ -15,4 +15,4 @@ I am a **Flutter & Frontend Developer** passionate about building clean, user-fr
 #### 💼 Let's Work Together
 - 🌱 Currently building real-world Flutter & frontend projects
 - 🤝 Available for **Freelance Projects** and **Internships**
-- 📫 Reach me at: **[Aapki Email ID]**
+- 📫 Reach me at: **[iasarmangupta@gmail.com]**
