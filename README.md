@@ -1,19 +1,18 @@
-# Hi, I'm Arman Gupta 👋
+### Hi there, I'm [Aapka Naam] 👋
 
-### Aspiring Flutter Developer
+I am a **Flutter & Frontend Developer** passionate about building clean, user-friendly mobile applications and modern web interfaces. I love turning ideas into fast, responsive, and visually appealing digital products.
 
-I'm learning Flutter and Dart and building mobile applications with Firebase.
+#### 🚀 What I Do
+- 📱 **Mobile App Development:** Cross-platform Android & iOS apps using **Flutter & Dart**
+- 💻 **Frontend Web Development:** Responsive, modern websites with clean UI/UX
+- 🎨 **UI Implementation:** Converting designs into smooth, interactive code
 
-### 🛠️ Skills
-- Flutter
-- Dart
-- Firebase
-- Git & GitHub
+#### 🛠️ Tech Stack & Tools
+- **Languages:** Dart, JavaScript, HTML5, CSS3
+- **Frameworks:** Flutter
+- **Tools:** Git, GitHub, VS Code, Android Studio, Firebase
 
-### 🚀 Currently Working On
-- Building Classico, a Flutter social application
-- Improving my Dart programming skills
-- Learning real-world app development
-
-### 🎯 My Goal
-To become a skilled Flutter developer by building practical projects.
+#### 💼 Let's Work Together
+- 🌱 Currently building real-world Flutter & frontend projects
+- 🤝 Available for **Freelance Projects** and **Internships**
+- 📫 Reach me at: **[Aapki Email ID]**
